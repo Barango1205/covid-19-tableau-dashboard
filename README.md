@@ -1,6 +1,6 @@
 # Global COVID-19 Dashboard
 
-This Tableau project explores historical COVID-19 data at global, continent,
+This SQL and Tableau project explores historical COVID-19 data at global, continent,
 and country levels. It compares reported cases and deaths and shows how
 reported cases as a share of population changed over time in selected countries.
 
